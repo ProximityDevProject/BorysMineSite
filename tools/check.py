@@ -22,7 +22,7 @@ class Page(HTMLParser):
                 self.urls.append(value)
 
 docs = {file:Page(file) for file in root.glob('*.html')}
-assert len(docs) == 6
+assert len(docs) == 7
 for file, page in docs.items():
     for link in page.urls:
         uri = urlsplit(link)

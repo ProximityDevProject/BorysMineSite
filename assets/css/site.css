@@ -134,7 +134,7 @@ code{overflow-wrap:anywhere;color:var(--lime)}
   #links{gap:14px;font-size:15px}
   .brand{font-size:25px}
 }
-@media(max-width:875px){
+@media(max-width:1000px){
   nav{flex-wrap:wrap;min-height:68px;padding:9px 0;gap:10px}
   nav .btn{margin-left:auto}
   #links{width:100%;order:4;flex-wrap:wrap}
@@ -198,3 +198,17 @@ code{overflow-wrap:anywhere;color:var(--lime)}
 }
 @media(max-width:360px){nav .icon{display:none}.brand{font-size:21px}.hero .actions>*{width:100%}.build .between{display:grid}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.binding{display:grid;grid-template-columns:1fr 1fr;border:5px solid #402429;background:#874433;padding:11px;border-radius:12px;margin:26px 0 16px;box-shadow:0 6px #241720,inset 0 0 0 3px #be7651}
+.leaf{position:relative;min-width:0;padding:31px 9% 55px 13%;background:linear-gradient(90deg,transparent 9%,#b7443e66 9%,#b7443e66 calc(9% + 1px),transparent calc(9% + 1px)),repeating-linear-gradient(#ffefc900 0 29px,#72889055 29px 30px),#ffefcc;color:#462f27;box-shadow:inset -28px 0 30px -15px #70461e69,0 4px #c79d64;border-radius:6px 0 0 6px;line-height:30px}
+.leaf+ .leaf{box-shadow:inset 28px 0 30px -15px #70461e69,0 4px #c79d64;border-radius:0 6px 6px 0}
+.leaf+.leaf:before{content:'';position:absolute;top:-16px;right:9%;height:64px;width:25px;background:#ae392b;clip-path:polygon(0 0,100% 0,100% 100%,50% 80%,0 100%)}
+.leaf h2{color:#74392b;font:700 clamp(21px,2.4vw,32px)/60px var(--pixel);margin:0;text-shadow:none}
+.leaf p,.leaf summary,.leaf details,.leaf textarea{color:#413127;background:none;font:17px/30px Rubik,sans-serif;padding:0;margin:0;border:0}
+.leaf strong,.leaf a,.leaf summary,.leaf output{color:#185552;font-weight:600}
+.leaf b{position:absolute;bottom:6px;left:48%;color:#905444}
+#print{margin:20px auto 0;width:88%;display:block;transform:rotate(-3deg);border:7px solid #fff9e6;box-shadow:0 3px 6px #42240e55}
+#note{width:100%;resize:vertical;display:block}
+.journal button:disabled{opacity:.45}
+@media(max-width:760px){.binding{grid-template-columns:1fr;gap:12px;padding:6px}.leaf{padding-right:6%}.leaf h2{line-height:30px;margin:15px 0}.journal .between{gap:0;flex-wrap:wrap}}
+.options label{cursor:pointer}.options input{accent-color:#f6b345}#styleCat{background:#302938;color:#fff4d8;padding:8px;font:inherit}

@@ -3,7 +3,7 @@
 {% block content %}
 <div class="wrap block"><div class="eyebrow"><i class="icon paw"></i>Кадры из игры</div><h1>Галерея</h1>
 <div class="filters" aria-label="Категории снимков">
-{% for cat in ['Все','Мир','Интерфейс','Стройка'] %}<button aria-pressed="{{'true' if loop.first else 'false'}}">{{cat}}</button>{% endfor %}
+{% for cat in ['Все','Мир','Интерфейс','Стройка','Гардероб'] %}<button aria-pressed="{{'true' if loop.first else 'false'}}">{{cat}}</button>{% endfor %}
 </div>
 <div class="shots">
 {% for id,title,category,detail in shots %}

@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block js %}<script defer src="assets/js/journal.js"></script>{% endblock %}
+{% block content %}
+<div class="wrap block">
+<div class="eyebrow"><i class="icon paw"></i>Дневник Бори · 2.1.0</div>
+<h1>Маяки тихой долины</h1>
+<div class="between"><div class="actions"><button class="btn small gold" id="read">История</button><button class="btn small" id="write">Мои записи</button></div><div class="actions"><button class="btn small" id="prev" aria-label="Предыдущий разворот">←</button><output id="where" aria-live="polite"></output><button class="btn small" id="forward" aria-label="Следующий разворот">→</button></div></div>
+<div class="binding">
+<section class="leaf"><strong id="rubric"></strong><h2 id="chapter"></h2><p id="prose"></p><img id="print" src="assets/images/hill.webp" alt=""><b id="verso"></b></section>
+<section class="leaf"><strong>Полевые записи</strong><h2 id="heading"></h2>
+<div id="clue"><p id="goal"></p><details id="secret"><summary>Узнать развязки</summary><p id="endA"></p><p id="endB"></p></details><a href="guide.html#story">Как играть →</a></div>
+<div id="memo" hidden><textarea maxlength="320" id="note" rows="8" aria-label="Личная запись" placeholder="День, место, находки…"></textarea><output id="saved" role="status"></output></div><b id="recto"></b></section>
+</div>
+<p class="fine">Листай стрелками ← →. Личные записи остаются в этом браузере. В Minecraft свой дневник в сохранении мира. Открой его клавишей J.</p>
+</div>
+{% endblock %}
