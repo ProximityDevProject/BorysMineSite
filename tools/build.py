@@ -6,9 +6,24 @@ from jinja2 import Environment, FileSystemLoader, StrictUndefined
 tools = Path(__file__).resolve().parent
 env = Environment(loader=FileSystemLoader(tools / 'templates'), autoescape=True,
                   undefined=StrictUndefined, trim_blocks=True, lstrip_blocks=True)
-pages = dict(index='Главная', friend='Про Борю', house='Дом в 3D', journal='Дневник',
+pages = dict(index='Главная', friend='Про Борю', house='Усадьба', journal='Дневник',
              gallery='Галерея', guide='Справочник', download='Скачать')
 shots = [
+    ('dawn','На рассвете','Мир','Равнина и дом Бори. IterationT 3.2.0 fix1, Ultra, дальность 24 чанка.'),
+    ('night','Ночная смена','Мир','Та же точка у дома ночью. Ресурс-паки Faithful 32x и Better Leaves.'),
+    ('hall','Большой дом','Усадьба','Второй этаж, каминная труба, библиотека и общая мастерская.'),
+    ('greenhouse','Теплица','Усадьба','Стеклянная крыша, земля для грядок и котлы.'),
+    ('kitchen','Летняя кухня','Усадьба','Две коптильни и столы под навесом.'),
+    ('pen','Загон','Усадьба','После постройки в ограде появляются две коровы.'),
+    ('forge','Кузница','Усадьба','Плавильная печь, наковальня, бочка и стол кузнеца.'),
+    ('mine','Вход в шахту','Усадьба','Под навесом начинается трёхблочный спуск.'),
+    ('outfit','Летний комплект','Гардероб','Соломенная шляпа, мятный шарф и жилет.'),
+    ('beret','Праздничный комплект','Гардероб','Берет с пером и свитер в полоску.'),
+    ('crown','Корона долины','Гардероб','Награда за завершение большого дома.'),
+    ('materials','Материалы для дома','Интерфейс','На развороте видны имеющиеся запасы и недостающие материалы. В расчёт входит и сумка. Пример со стандартным шрифтом. '),
+    ('panel','Панель спутника','Интерфейс','Сумка, метки и команды для Бори.'),
+    ('settings','Настройки книги','Интерфейс','Подбери шрифт, размер стопок и положение панели.'),
+    ('bag','Сумка Бори','Интерфейс','Девять личных ячеек для припасов.'),
     ('hill', 'У дома на реке', 'Мир', 'Склон с цветами, Боря и его дом. Кадр снят с Complementary Unbound.'),
     ('menu', 'Главное меню', 'Интерфейс', 'Лапки на кнопках и фирменная надпись By GG_godd.'),
     ('home2', 'Дневник Бори', 'Интерфейс', 'Настроение, запасы сил и прогресс строительства по клавише J.'),
@@ -25,5 +40,5 @@ shots = [
 guide = json.loads((tools / 'guide.json').read_text())
 for name, title in pages.items():
     doc = env.get_template(name+'.html').render(name=name, title=title, pages=pages,
-              shots=shots, guide=guide, release='https://raw.githubusercontent.com/ProximityDevProject/BoryaMine/v2.1.0-r2/dist/Borya-Journey-2.1.0')
+              shots=shots, guide=guide, release='https://raw.githubusercontent.com/ProximityDevProject/BoryaMine/v2.2.0/dist/BoryaCraft-2.2.0')
     (tools.parent / (name+'.html')).write_text(doc+'\n')

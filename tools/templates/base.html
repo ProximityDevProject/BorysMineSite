@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if name!='index' %}{{ title }} · {% endif %}МяуCraft — Боря Edition</title>
-<meta name="description" content="{% block description %}Мод для одиночного выживания в Minecraft Java 1.21.1. Подружись с Борей, уходи с ним в экспедиции и построй дом у реки.{% endblock %}">
+<title>{% if name!='index' %}{{ title }} · {% endif %}BoryaCraft</title>
+<meta name="description" content="{% block description %}Мод для совместного и одиночного выживания в Minecraft Java 1.21.1. Подружись с Борей, уходи с ним в экспедиции и построй дом у реки.{% endblock %}">
 <meta name="theme-color" content="#191822">
 <script src="assets/js/theme.js"></script>
-<meta property="og:image" content="https://proximitydevproject.github.io/BorysMineSite/assets/images/hill.webp">
-<meta property="og:title" content="{{title}} · МяуCraft — Боря Edition">
+<meta property="og:image" content="https://proximitydevproject.github.io/BorysMineSite/assets/images/dawn.webp">
+<meta property="og:title" content="{{title}} · BoryaCraft">
 <link rel="icon" href="assets/images/borya.png">
 <link rel="preload" href="assets/fonts/pixel.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css">
@@ -18,7 +18,7 @@
 <body class="{{name}}">
 <a class="skip" href="#main">К содержанию</a>
 <header><nav class="wrap" aria-label="Основное меню">
-<a href="index.html" class="brand"><img width="42" height="42" alt="" src="assets/images/borya.png">Мяу<span>Craft</span></a>
+<a href="index.html" class="brand"><img width="42" height="42" alt="" src="assets/images/borya.png">Borya<span>Craft</span></a>
 <button id="burger" aria-controls="links" aria-expanded="false" aria-label="Меню"><i></i><i></i><i></i></button>
 <div id="links">
 {% for page,label in pages.items() if page!='download' %}
@@ -32,9 +32,9 @@
 {% block content %}{% endblock %}
 </main>
 <footer><div class="wrap">
-<div class="between"><a class="brand" href="index.html"><img width="38" height="38" src="assets/images/borya.png" alt="">Мяу<span>Craft</span></a>
-<div class="footlinks"><a href="guide.html">Помощь</a><a href="https://github.com/ProximityDevProject/BoryaMine">GitHub мода ↗</a><a href="https://github.com/ProximityDevProject/BorysMineSite">Код сайта ↗</a></div></div>
-<p>Боря Edition — GG_godd. Автор оригинального мода «Боря» — DoNila.<br>Неофициальная модификация для Minecraft. Проект не связан с Mojang или Microsoft.</p>
+<div class="between"><a class="brand" href="index.html"><img width="38" height="38" src="assets/images/borya.png" alt="">Borya<span>Craft</span></a>
+<div class="footlinks"><a href="guide.html">Помощь</a><a href="https://github.com/ProximityDevProject/BoryaMine">GitHub мода ↗</a><a href="https://github.com/ProximityDevProject/BoryaMine/issues/new">Сообщить об ошибке ↗</a></div></div>
+<p>BoryaCraft — GG_godd. Автор оригинального мода «Боря» — DoNila.<br>Неофициальная модификация для Minecraft. Проект не связан с Mojang или Microsoft.</p>
 <div class="footlinks fine"><a href="assets/audio/credits.txt">Записи и авторы</a><a href="assets/fonts/Pixelify-OFL.txt">Pixelify Sans</a><a href="assets/fonts/Rubik-OFL.txt">Rubik</a><a href="#main">Наверх ↑</a></div>
 </div></footer>
 </body></html>

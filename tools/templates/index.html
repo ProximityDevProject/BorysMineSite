@@ -1,9 +1,9 @@
 {% extends 'base.html' %}
 {% block content %}
 <section class="hero"><div class="wrap">
-<div class="pill"><i></i> 2.1.0 · сборка 2 <span>•</span> Minecraft Java 1.21.1</div>
-<h1>МяуCraft<small>Боря Edition</small></h1>
-<p>В переплёте дневника Боря нашёл рыжий волосок. Пройди по следам кошки Искры и узнай, почему в долине погасли маяки.</p>
+<div class="pill"><i></i> 2.2.0 <span>•</span> Minecraft Java 1.21.1</div>
+<h1>BoryaCraft<small>Усадьба Бори</small></h1>
+<p>Собери Боре походный комплект, построй усадьбу и пройди по следам Искры. Играй один или вместе с друзьями.</p>
 <div class="actions"><a href="download.html" class="btn gold"><i class="icon down"></i>Скачать мод</a><a href="journal.html" class="btn dark"><i class="icon paw"></i>Маяки тихой долины</a></div>
 </div><div class="sparks" aria-hidden="true">{% for i in range(10) %}<i style="left:{{51+(i*17)%47}}%;top:{{43+(i*19)%45}}%;animation-delay:-{{i*0.7}}s"></i>{% endfor %}</div><div class="turf"></div></section>
 <section class="wrap shortcuts" aria-label="Быстрые подсказки">
@@ -14,7 +14,7 @@
 <section class="wrap block">
 <div class="eyebrow"><i class="icon paw"></i>Вместе с Борей</div><h2>С чего начнём?</h2>
 <div class="cards">
-{% for slug,shot,heading,desc in [('house','home3','Собрать дом','Вращай модель, снимай крышу и наблюдай за стройкой.'),('journal','home2','Открыть дневник','Перелистывай главы и записывай свои открытия.'),('gallery','hill','Заглянуть в мир','Посмотри, как выглядят дом, меню и панель Бори в игре.')] %}
+{% for slug,shot,heading,desc in [('house','hall','Построить усадьбу','Сравни девять чертежей и собери материалы для каждого проекта.'),('journal','home2','Открыть дневник','Перелистывай главы и записывай свои открытия.'),('gallery','hill','Заглянуть в мир','Посмотри, как выглядят дом, меню и панель Бори в игре.')] %}
 <a class="card panel" href="{{slug}}.html"><img loading="lazy" src="assets/images/{{shot}}.webp" alt=""><div><h3>{{heading}} <span>→</span></h3><p>{{desc}}</p></div></a>
 {% endfor %}
 </div>

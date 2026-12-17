@@ -46,7 +46,7 @@ nav{min-height:78px}
 #links a[aria-current],#links a:hover,.footlinks a:hover{color:var(--gold)}
 #links a[aria-current]:after{content:'';position:absolute;bottom:1px;left:0;right:0;height:3px;background:currentColor}
 #burger{display:none}
-.hero{min-height:clamp(550px,46vw,810px);display:grid;align-items:center;background:linear-gradient(90deg,#12131ff5,#101421aa 26%,#0e122108 59%),linear-gradient(0deg,#15151dbb,transparent 28%),url(../images/hill.webp) 50% 55%/cover;position:relative}
+.hero{min-height:clamp(550px,46vw,810px);display:grid;align-items:center;background:linear-gradient(90deg,#12131ff5,#101421aa 26%,#0e122108 59%),linear-gradient(0deg,#15151dbb,transparent 28%),var(--scene) 50% 55%/cover;position:relative}
 .hero .wrap{padding:60px 0 86px}
 .pill{display:inline-flex;gap:10px;border:2px solid #ffffff3d;background:#131623cc;color:#fff4d9;padding:5px 13px;font-size:14px;font-weight:550}
 .pill i{width:9px;height:9px;background:var(--lime);box-shadow:0 2px #4c813c}
@@ -166,7 +166,7 @@ code{overflow-wrap:anywhere;color:var(--lime)}
   .brand img{width:34px;height:34px;margin-right:6px}
   nav .btn.small{font-size:17px;padding:9px 11px 11px;min-height:42px;gap:6px}
   nav{gap:6px}
-  .hero{min-height:0;background:linear-gradient(transparent 45vw,#181821 75vw),url(../images/hill.webp) 65% top/auto 74vw no-repeat;align-items:end;padding-top:61vw}
+  .hero{min-height:0;background:linear-gradient(transparent 45vw,#181821 75vw),var(--scene) 65% top/auto 74vw no-repeat;align-items:end;padding-top:61vw}
   .hero .wrap{padding:0 0 69px}
   .hero h1{font-size:clamp(57px,15.8vw,88px);margin-top:12px}
   .hero p{margin:18px 0 20px;max-width:430px;font-size:17px}
@@ -264,7 +264,7 @@ select,#jump,input::file-selector-button{border:2px solid var(--rim);border-radi
 #caption{flex:1}
 #large{touch-action:pan-y pinch-zoom}
 @media(max-width:640px){
- [data-theme=light] .hero{background:linear-gradient(transparent 46vw,var(--bg) 74vw),url(../images/hill.webp) 65% top/auto 74vw no-repeat}
+ [data-theme=light] .hero{background:linear-gradient(transparent 46vw,var(--bg) 74vw),var(--scene) 65% top/auto 74vw no-repeat}
  [data-theme=light] .hero p{color:var(--ink);text-shadow:none}
  [data-theme=light] .hero::before{display:none}
 }
@@ -276,3 +276,26 @@ select,#jump,input::file-selector-button{border:2px solid var(--rim);border-radi
 .shortcuts a{display:flex;align-items:center;justify-content:center;gap:12px;background:var(--panel);border:2px solid var(--rim);border-bottom-width:4px;padding:12px;border-radius:4px;font-weight:600}
 .shortcuts a:hover{color:var(--gold);border-color:currentColor}
 @media(max-width:640px){.shortcuts{grid-template-columns:repeat(2,1fr);gap:8px}.shortcuts a{justify-content:start;padding:9px;gap:8px;font-size:15px}}
+
+:root{--scene:url(../images/night.webp)}
+:root[data-theme=light]{--scene:url(../images/dawn.webp)}
+.hero h1{font-size:clamp(68px,7vw,114px)}
+.hero small{font-size:.46em;margin-top:.25em}
+.hero .pill{background:#12131fd9}
+[data-theme=light] .sparks{display:none}
+.blueprints{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.blueprints button{background:var(--panel);border:2px solid var(--rim);border-bottom-width:4px;padding:8px 14px;border-radius:4px;color:var(--ink);font-weight:600}
+.blueprints button[aria-pressed=true]{color:#362513;background:var(--accent);border-color:#b17736}
+#modelTitle{font-size:clamp(32px,3vw,48px)}
+#modelHelp{min-height:84px}
+#modelStage{position:relative}
+#modelStage .marker{position:absolute;top:8px;left:8px;color:#fff4da;background:#151525dd;padding:3px 9px;border-radius:4px;font-size:13px}
+#modelStage canvas{max-height:58vh;object-fit:contain}
+.shot img{image-rendering:auto}
+#lookPanel{margin:38px 0}
+#lookPanel select{width:100%;margin-bottom:8px}
+#lookPanel label{font-size:15px;color:var(--muted)}
+#dress{background:radial-gradient(ellipse at 50% 30%,#537b8c,#24243a);border-radius:4px}
+[data-theme=light] #dress{background:radial-gradient(ellipse at 50% 30%,#fff8cb,#8dc4cd)}
+@media(max-width:640px){.hero h1{font-size:clamp(45px,14.4vw,82px)}.hero,[data-theme=light] .hero{background-position:center top,80% top}nav .brand{font-size:19px}.blueprints button{padding:7px 10px;font-size:14px}}
+@media(max-width:375px){nav .brand img{display:none}}

@@ -3,26 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Про Борю · МяуCraft — Боря Edition</title>
-<meta name="description" content="Мод для одиночного выживания в Minecraft Java 1.21.1. Подружись с Борей, уходи с ним в экспедиции и построй дом у реки.">
+<title>Про Борю · BoryaCraft</title>
+<meta name="description" content="Мод для совместного и одиночного выживания в Minecraft Java 1.21.1. Подружись с Борей, уходи с ним в экспедиции и построй дом у реки.">
 <meta name="theme-color" content="#191822">
 <script src="assets/js/theme.js"></script>
-<meta property="og:image" content="https://proximitydevproject.github.io/BorysMineSite/assets/images/hill.webp">
-<meta property="og:title" content="Про Борю · МяуCraft — Боря Edition">
+<meta property="og:image" content="https://proximitydevproject.github.io/BorysMineSite/assets/images/dawn.webp">
+<meta property="og:title" content="Про Борю · BoryaCraft">
 <link rel="icon" href="assets/images/borya.png">
 <link rel="preload" href="assets/fonts/pixel.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css">
 <script defer src="assets/js/site.js"></script>
-<script defer src="assets/js/friend.js"></script></head>
+<script defer src="assets/js/wardrobe.js"></script><script defer src="assets/js/friend.js"></script></head>
 <body class="friend">
 <a class="skip" href="#main">К содержанию</a>
 <header><nav class="wrap" aria-label="Основное меню">
-<a href="index.html" class="brand"><img width="42" height="42" alt="" src="assets/images/borya.png">Мяу<span>Craft</span></a>
+<a href="index.html" class="brand"><img width="42" height="42" alt="" src="assets/images/borya.png">Borya<span>Craft</span></a>
 <button id="burger" aria-controls="links" aria-expanded="false" aria-label="Меню"><i></i><i></i><i></i></button>
 <div id="links">
 <a href="index.html">Главная</a>
 <a href="friend.html" aria-current="page">Про Борю</a>
-<a href="house.html">Дом в 3D</a>
+<a href="house.html">Усадьба</a>
 <a href="journal.html">Дневник</a>
 <a href="gallery.html">Галерея</a>
 <a href="guide.html">Справочник</a>
@@ -40,7 +40,16 @@
 <audio id="meow" src="assets/audio/silas.ogg" preload="none"></audio><audio id="purr" src="assets/audio/purr1.ogg" preload="none"></audio>
 <p class="fine">В игре нажми <kbd>J</kbd> → Отчёт → Голос, чтобы изменить громкость новых реплик.</p></div></div>
 <section class="strip"><img src="assets/images/borya.png" alt=""><div><div class="eyebrow">Факт из заголовка игры</div><strong id="fact" aria-live="polite"></strong></div><button id="next" class="btn small">Ещё факт →</button></section>
-<h2>Когда Боря рядом</h2><p>Покажи ему нитку, затем цветок или рыбу. Между реакциями дай Боре полминуты. Возвращайся на место вашей первой встречи в другой день и загляни в «Память».</p><div class="cards"><a class="panel card" href="journal.html"><img src="assets/images/scarf.webp" alt="Алый шарф"><div><h3>Алый шарф</h3><p>Первая глава</p></div></a><a class="panel card" href="journal.html"><img src="assets/images/bow.webp" alt="Морской бант"><div><h3>Морской бант</h3><p>Вторая глава</p></div></a><a class="panel card" href="journal.html"><img src="assets/images/star.webp" alt="Золотая звезда"><div><h3>Золотая звезда</h3><p>Финал истории</p></div></a></div><p>За первую экспедицию открывается ещё и походный ранец. Примерить все четыре вещи можно <a class="textlink" href="house.html">на модели Бори →</a></p>
+<section id="lookPanel" class="split panel pad">
+<div><canvas id="dress" width="700" height="630" tabindex="0" aria-label="Боря в 3D. Вращай мышью или стрелками"></canvas><div class="between"><span class="fine">Потяни, чтобы повернуть</span><button class="plain" id="front">Вид спереди</button></div></div>
+<div><div class="eyebrow"><i class="icon paw"></i>20 вещей · 4 слота</div><h2>Примерочная</h2><p>Собери комплект для Бори. В игре открой <kbd>J</kbd> → Стиль. Здесь доступны и награды за сюжет и строительство.</p>
+<label>Головной убор<select><option>Без шапки</option><option>Соломенная шляпа</option><option>Берет с пером</option><option>Шапка с помпоном</option><option>Цилиндр</option><option>Каска шахтёра</option><option>Корона долины</option></select></label>
+<label>На шее<select><option>Без украшений</option><option>Алый шарф</option><option>Морской бант</option><option>Золотая звезда</option><option>Мятный шарф</option><option>Сиреневый шарф</option><option>Янтарный шарф</option></select></label>
+<label>Одежда<select><option>Без одежды</option><option>Зелёный жилет</option><option>Свитер в полоску</option><option>Плащ дождя</option><option>Фартук кузнеца</option><option>Камзол смотрителя</option></select></label>
+<label>За спиной<select><option>Без сумки</option><option>Походный ранец</option><option>Сумка почтальона</option><option>Туристический коврик</option></select></label>
+<div class="actions"><button id="randomLook" class="btn small gold">Случайный образ</button><button id="stripLook" class="plain">Снять всё</button></div>
+</div></section>
+<h2>Когда Боря рядом</h2><p>Покажи ему нитку, затем цветок или рыбу. Между реакциями дай Боре полминуты. Возвращайся на место вашей первой встречи в другой день и загляни в «Память».</p><div class="cards"><a class="panel card" href="journal.html"><img src="assets/images/scarf.webp" alt="Алый шарф"><div><h3>Алый шарф</h3><p>Первая глава</p></div></a><a class="panel card" href="journal.html"><img src="assets/images/bow.webp" alt="Морской бант"><div><h3>Морской бант</h3><p>Вторая глава</p></div></a><a class="panel card" href="journal.html"><img src="assets/images/star.webp" alt="Золотая звезда"><div><h3>Золотая звезда</h3><p>Финал истории</p></div></a></div><p>За первую экспедицию открывается ещё и походный ранец. Примерить все вещи можно <a class="textlink" href="#lookPanel">в примерочной →</a></p>
 <h2>Восемь характеров</h2><p>При первом знакомстве дневник запоминает один характер. Открой вкладку «Боря», чтобы узнать, что любит твой напарник.</p>
 <div class="traits">
 <article class="panel pad"><i class="icon paw"></i><h3>Следопыт</h3><p>Раньше замечает угрозы. Любит высоту и новые биомы.</p></article>
@@ -55,9 +64,9 @@
 </div>
 </main>
 <footer><div class="wrap">
-<div class="between"><a class="brand" href="index.html"><img width="38" height="38" src="assets/images/borya.png" alt="">Мяу<span>Craft</span></a>
-<div class="footlinks"><a href="guide.html">Помощь</a><a href="https://github.com/ProximityDevProject/BoryaMine">GitHub мода ↗</a><a href="https://github.com/ProximityDevProject/BorysMineSite">Код сайта ↗</a></div></div>
-<p>Боря Edition — GG_godd. Автор оригинального мода «Боря» — DoNila.<br>Неофициальная модификация для Minecraft. Проект не связан с Mojang или Microsoft.</p>
+<div class="between"><a class="brand" href="index.html"><img width="38" height="38" src="assets/images/borya.png" alt="">Borya<span>Craft</span></a>
+<div class="footlinks"><a href="guide.html">Помощь</a><a href="https://github.com/ProximityDevProject/BoryaMine">GitHub мода ↗</a><a href="https://github.com/ProximityDevProject/BoryaMine/issues/new">Сообщить об ошибке ↗</a></div></div>
+<p>BoryaCraft — GG_godd. Автор оригинального мода «Боря» — DoNila.<br>Неофициальная модификация для Minecraft. Проект не связан с Mojang или Microsoft.</p>
 <div class="footlinks fine"><a href="assets/audio/credits.txt">Записи и авторы</a><a href="assets/fonts/Pixelify-OFL.txt">Pixelify Sans</a><a href="assets/fonts/Rubik-OFL.txt">Rubik</a><a href="#main">Наверх ↑</a></div>
 </div></footer>
 </body></html>

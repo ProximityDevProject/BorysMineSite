@@ -1,14 +1,14 @@
-# МяуCraft · Боря Edition
+# BoryaCraft · Боря Edition
 
-[Открыть сайт](https://proximitydevproject.github.io/BorysMineSite/) · Сайт о моде для Minecraft Java 1.21.1. [Скачать релиз 2.1.0](https://github.com/ProximityDevProject/BoryaMine/releases/tag/v2.1.0-r2) · [Мобильный вид](preview-mobile.png)
+[Открыть сайт](https://proximitydevproject.github.io/BorysMineSite/) · Сайт о моде для Minecraft Java 1.21.1. [Скачать релиз 2.2.0](https://github.com/ProximityDevProject/BoryaMine/releases/tag/v2.2.0) · [Мобильный вид](preview-mobile.png)
 
 ![Главная страница](preview.png)
 
 ## Разделы
 
 - Главная — знакомство и быстрые переходы.
-- Про Борю — восемь характеров, записи мяуканья и мурлыканья, факты о кошках.
-- Дом в 3D — вращение мышью, пальцем и стрелками, просмотр интерьера, 296 блоков из [игрового чертежа](https://github.com/ProximityDevProject/BoryaMine/blob/main/house.csv) и список запасов. Отметки сохраняются в localStorage.
+- Про Борю — 3D-примерочная с 20 вещами, восемь характеров, записи мяуканья и мурлыканья, факты о кошках.
+- Усадьба — девять интерактивных моделей из игровых чертежей, пошаговая стройка и отдельный список материалов для каждого проекта.
 - Дневник — шесть глав, развязки и восемь личных заметок в браузере с выгрузкой в TXT.
 - Галерея — фильтры, просмотр крупным планом, листание пальцем, стрелки и Escape.
 - Справочник — поиск по игровым механикам и инструкции.

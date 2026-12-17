@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Галерея · МяуCraft — Боря Edition</title>
-<meta name="description" content="Мод для одиночного выживания в Minecraft Java 1.21.1. Подружись с Борей, уходи с ним в экспедиции и построй дом у реки.">
+<title>Галерея · BoryaCraft</title>
+<meta name="description" content="Мод для совместного и одиночного выживания в Minecraft Java 1.21.1. Подружись с Борей, уходи с ним в экспедиции и построй дом у реки.">
 <meta name="theme-color" content="#191822">
 <script src="assets/js/theme.js"></script>
-<meta property="og:image" content="https://proximitydevproject.github.io/BorysMineSite/assets/images/hill.webp">
-<meta property="og:title" content="Галерея · МяуCraft — Боря Edition">
+<meta property="og:image" content="https://proximitydevproject.github.io/BorysMineSite/assets/images/dawn.webp">
+<meta property="og:title" content="Галерея · BoryaCraft">
 <link rel="icon" href="assets/images/borya.png">
 <link rel="preload" href="assets/fonts/pixel.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css">
@@ -17,12 +17,12 @@
 <body class="gallery">
 <a class="skip" href="#main">К содержанию</a>
 <header><nav class="wrap" aria-label="Основное меню">
-<a href="index.html" class="brand"><img width="42" height="42" alt="" src="assets/images/borya.png">Мяу<span>Craft</span></a>
+<a href="index.html" class="brand"><img width="42" height="42" alt="" src="assets/images/borya.png">Borya<span>Craft</span></a>
 <button id="burger" aria-controls="links" aria-expanded="false" aria-label="Меню"><i></i><i></i><i></i></button>
 <div id="links">
 <a href="index.html">Главная</a>
 <a href="friend.html">Про Борю</a>
-<a href="house.html">Дом в 3D</a>
+<a href="house.html">Усадьба</a>
 <a href="journal.html">Дневник</a>
 <a href="gallery.html" aria-current="page">Галерея</a>
 <a href="guide.html">Справочник</a>
@@ -33,8 +33,23 @@
 <main id="main">
 <div class="wrap block"><div class="eyebrow"><i class="icon paw"></i>Кадры из игры</div><h1>Галерея</h1>
 <div class="filters" aria-label="Категории снимков">
-<button aria-pressed="true">Все</button><button aria-pressed="false">Мир</button><button aria-pressed="false">Интерфейс</button><button aria-pressed="false">Стройка</button><button aria-pressed="false">Гардероб</button></div>
+<button aria-pressed="true">Все</button><button aria-pressed="false">Мир</button><button aria-pressed="false">Интерфейс</button><button aria-pressed="false">Стройка</button><button aria-pressed="false">Усадьба</button><button aria-pressed="false">Гардероб</button></div>
 <div class="shots">
+<a class="panel shot" data-cat="Мир" href="assets/images/dawn.webp"><img src="assets/images/dawn.webp" alt="На рассвете" loading="lazy"><div><h3>На рассвете <span>↗</span></h3><p>Равнина и дом Бори. IterationT 3.2.0 fix1, Ultra, дальность 24 чанка.</p></div></a>
+<a class="panel shot" data-cat="Мир" href="assets/images/night.webp"><img src="assets/images/night.webp" alt="Ночная смена" loading="lazy"><div><h3>Ночная смена <span>↗</span></h3><p>Та же точка у дома ночью. Ресурс-паки Faithful 32x и Better Leaves.</p></div></a>
+<a class="panel shot" data-cat="Усадьба" href="assets/images/hall.webp"><img src="assets/images/hall.webp" alt="Большой дом" loading="lazy"><div><h3>Большой дом <span>↗</span></h3><p>Второй этаж, каминная труба, библиотека и общая мастерская.</p></div></a>
+<a class="panel shot" data-cat="Усадьба" href="assets/images/greenhouse.webp"><img src="assets/images/greenhouse.webp" alt="Теплица" loading="lazy"><div><h3>Теплица <span>↗</span></h3><p>Стеклянная крыша, земля для грядок и котлы.</p></div></a>
+<a class="panel shot" data-cat="Усадьба" href="assets/images/kitchen.webp"><img src="assets/images/kitchen.webp" alt="Летняя кухня" loading="lazy"><div><h3>Летняя кухня <span>↗</span></h3><p>Две коптильни и столы под навесом.</p></div></a>
+<a class="panel shot" data-cat="Усадьба" href="assets/images/pen.webp"><img src="assets/images/pen.webp" alt="Загон" loading="lazy"><div><h3>Загон <span>↗</span></h3><p>После постройки в ограде появляются две коровы.</p></div></a>
+<a class="panel shot" data-cat="Усадьба" href="assets/images/forge.webp"><img src="assets/images/forge.webp" alt="Кузница" loading="lazy"><div><h3>Кузница <span>↗</span></h3><p>Плавильная печь, наковальня, бочка и стол кузнеца.</p></div></a>
+<a class="panel shot" data-cat="Усадьба" href="assets/images/mine.webp"><img src="assets/images/mine.webp" alt="Вход в шахту" loading="lazy"><div><h3>Вход в шахту <span>↗</span></h3><p>Под навесом начинается трёхблочный спуск.</p></div></a>
+<a class="panel shot" data-cat="Гардероб" href="assets/images/outfit.webp"><img src="assets/images/outfit.webp" alt="Летний комплект" loading="lazy"><div><h3>Летний комплект <span>↗</span></h3><p>Соломенная шляпа, мятный шарф и жилет.</p></div></a>
+<a class="panel shot" data-cat="Гардероб" href="assets/images/beret.webp"><img src="assets/images/beret.webp" alt="Праздничный комплект" loading="lazy"><div><h3>Праздничный комплект <span>↗</span></h3><p>Берет с пером и свитер в полоску.</p></div></a>
+<a class="panel shot" data-cat="Гардероб" href="assets/images/crown.webp"><img src="assets/images/crown.webp" alt="Корона долины" loading="lazy"><div><h3>Корона долины <span>↗</span></h3><p>Награда за завершение большого дома.</p></div></a>
+<a class="panel shot" data-cat="Интерфейс" href="assets/images/materials.webp"><img src="assets/images/materials.webp" alt="Материалы для дома" loading="lazy"><div><h3>Материалы для дома <span>↗</span></h3><p>На развороте видны имеющиеся запасы и недостающие материалы. В расчёт входит и сумка. Пример со стандартным шрифтом. </p></div></a>
+<a class="panel shot" data-cat="Интерфейс" href="assets/images/panel.webp"><img src="assets/images/panel.webp" alt="Панель спутника" loading="lazy"><div><h3>Панель спутника <span>↗</span></h3><p>Сумка, метки и команды для Бори.</p></div></a>
+<a class="panel shot" data-cat="Интерфейс" href="assets/images/settings.webp"><img src="assets/images/settings.webp" alt="Настройки книги" loading="lazy"><div><h3>Настройки книги <span>↗</span></h3><p>Подбери шрифт, размер стопок и положение панели.</p></div></a>
+<a class="panel shot" data-cat="Интерфейс" href="assets/images/bag.webp"><img src="assets/images/bag.webp" alt="Сумка Бори" loading="lazy"><div><h3>Сумка Бори <span>↗</span></h3><p>Девять личных ячеек для припасов.</p></div></a>
 <a class="panel shot" data-cat="Мир" href="assets/images/hill.webp"><img src="assets/images/hill.webp" alt="У дома на реке" loading="lazy"><div><h3>У дома на реке <span>↗</span></h3><p>Склон с цветами, Боря и его дом. Кадр снят с Complementary Unbound.</p></div></a>
 <a class="panel shot" data-cat="Интерфейс" href="assets/images/menu.webp"><img src="assets/images/menu.webp" alt="Главное меню" loading="lazy"><div><h3>Главное меню <span>↗</span></h3><p>Лапки на кнопках и фирменная надпись By GG_godd.</p></div></a>
 <a class="panel shot" data-cat="Интерфейс" href="assets/images/home2.webp"><img src="assets/images/home2.webp" alt="Дневник Бори" loading="lazy"><div><h3>Дневник Бори <span>↗</span></h3><p>Настроение, запасы сил и прогресс строительства по клавише J.</p></div></a>
@@ -51,9 +66,9 @@
 <dialog id="zoom" aria-labelledby="caption"><div class="between"><strong id="caption"></strong><button class="plain" id="closeImage">Закрыть ×</button></div><img id="large" alt=""><p class="fine" id="detail"></p><div class="between"><button class="btn small" id="prev" aria-label="Предыдущий кадр">←</button><output id="number"></output><button class="btn small" id="forward" aria-label="Следующий кадр">→</button></div></dialog>
 </main>
 <footer><div class="wrap">
-<div class="between"><a class="brand" href="index.html"><img width="38" height="38" src="assets/images/borya.png" alt="">Мяу<span>Craft</span></a>
-<div class="footlinks"><a href="guide.html">Помощь</a><a href="https://github.com/ProximityDevProject/BoryaMine">GitHub мода ↗</a><a href="https://github.com/ProximityDevProject/BorysMineSite">Код сайта ↗</a></div></div>
-<p>Боря Edition — GG_godd. Автор оригинального мода «Боря» — DoNila.<br>Неофициальная модификация для Minecraft. Проект не связан с Mojang или Microsoft.</p>
+<div class="between"><a class="brand" href="index.html"><img width="38" height="38" src="assets/images/borya.png" alt="">Borya<span>Craft</span></a>
+<div class="footlinks"><a href="guide.html">Помощь</a><a href="https://github.com/ProximityDevProject/BoryaMine">GitHub мода ↗</a><a href="https://github.com/ProximityDevProject/BoryaMine/issues/new">Сообщить об ошибке ↗</a></div></div>
+<p>BoryaCraft — GG_godd. Автор оригинального мода «Боря» — DoNila.<br>Неофициальная модификация для Minecraft. Проект не связан с Mojang или Microsoft.</p>
 <div class="footlinks fine"><a href="assets/audio/credits.txt">Записи и авторы</a><a href="assets/fonts/Pixelify-OFL.txt">Pixelify Sans</a><a href="assets/fonts/Rubik-OFL.txt">Rubik</a><a href="#main">Наверх ↑</a></div>
 </div></footer>
 </body></html>
