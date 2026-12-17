@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Галерея · МяуCraft — Боря Edition</title>
+<meta name="description" content="Мод для одиночного выживания в Minecraft Java 1.21.1. Подружись с Борей, уходи с ним в экспедиции и построй дом у реки.">
+<meta name="theme-color" content="#191822">
+<link rel="icon" href="assets/images/borya.png">
+<link rel="preload" href="assets/fonts/pixel.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script defer src="assets/js/site.js"></script>
+<script defer src="assets/js/gallery.js"></script></head>
+<body class="gallery">
+<a class="skip" href="#main">К содержанию</a>
+<header><nav class="wrap" aria-label="Основное меню">
+<a href="index.html" class="brand"><img width="42" height="42" alt="" src="assets/images/borya.png">Мяу<span>Craft</span></a>
+<button id="burger" aria-controls="links" aria-expanded="false" aria-label="Меню"><i></i><i></i><i></i></button>
+<div id="links">
+<a href="index.html">Главная</a>
+<a href="friend.html">Про Борю</a>
+<a href="house.html">Дом в 3D</a>
+<a href="gallery.html" aria-current="page">Галерея</a>
+<a href="guide.html">Справочник</a>
+</div>
+<a class="btn gold small" href="download.html"><i class="icon down"></i>Скачать</a>
+</nav></header>
+<main id="main">
+<div class="wrap block"><div class="eyebrow"><i class="icon paw"></i>Кадры из игры</div><h1>Галерея</h1>
+<div class="filters" aria-label="Категории снимков">
+<button aria-pressed="true">Все</button><button aria-pressed="false">Мир</button><button aria-pressed="false">Интерфейс</button><button aria-pressed="false">Стройка</button></div>
+<div class="shots">
+<a class="panel shot" data-cat="Мир" href="assets/images/hill.webp"><img src="assets/images/hill.webp" alt="У дома на реке" loading="lazy"><div><h3>У дома на реке <span>↗</span></h3><p>Склон с цветами, Боря и его дом. Кадр снят с Complementary Unbound.</p></div></a>
+<a class="panel shot" data-cat="Интерфейс" href="assets/images/menu.webp"><img src="assets/images/menu.webp" alt="Главное меню" loading="lazy"><div><h3>Главное меню <span>↗</span></h3><p>Лапки на кнопках и фирменная надпись By GG_godd.</p></div></a>
+<a class="panel shot" data-cat="Интерфейс" href="assets/images/home2.webp"><img src="assets/images/home2.webp" alt="Дневник Бори" loading="lazy"><div><h3>Дневник Бори <span>↗</span></h3><p>Настроение, запасы сил и прогресс строительства по клавише J.</p></div></a>
+<a class="panel shot" data-cat="Стройка" href="assets/images/home1.webp"><img src="assets/images/home1.webp" alt="Работа над стенами" loading="lazy"><div><h3>Работа над стенами <span>↗</span></h3><p>Панель в левом верхнем углу показывает, сколько блоков уже на месте.</p></div></a>
+<a class="panel shot" data-cat="Стройка" href="assets/images/home3.webp"><img src="assets/images/home3.webp" alt="Готовый дом" loading="lazy"><div><h3>Готовый дом <span>↗</span></h3><p>Крыльцо, чердачное окно и дымоход. Снимок без шейдеров.</p></div></a>
+<a class="panel shot" data-cat="Стройка" href="assets/images/home4.webp"><img src="assets/images/home4.webp" alt="Внутри дома" loading="lazy"><div><h3>Внутри дома <span>↗</span></h3><p>Белая кровать, фонари, ковёр, рабочее место и две бочки.</p></div></a>
+</div></div>
+<dialog id="zoom" aria-labelledby="caption"><div class="between"><strong id="caption"></strong><button class="plain" id="closeImage">Закрыть ×</button></div><img id="large" alt=""><div class="between"><button class="btn small" id="prev" aria-label="Предыдущий кадр">←</button><output id="number"></output><button class="btn small" id="forward" aria-label="Следующий кадр">→</button></div></dialog>
+</main>
+<footer><div class="wrap">
+<div class="between"><a class="brand" href="index.html"><img width="38" height="38" src="assets/images/borya.png" alt="">Мяу<span>Craft</span></a>
+<div class="footlinks"><a href="guide.html">Помощь</a><a href="https://github.com/ProximityDevProject/BoryaMine">GitHub мода ↗</a><a href="https://github.com/ProximityDevProject/BorysMineSite">Код сайта ↗</a></div></div>
+<p>Боря Edition — GG_godd. Автор оригинального мода «Боря» — DoNila.<br>Неофициальная модификация для Minecraft. Проект не связан с Mojang или Microsoft.</p>
+<div class="footlinks fine"><a href="assets/audio/credits.txt">Записи и авторы</a><a href="assets/fonts/Pixelify-OFL.txt">Pixelify Sans</a><a href="assets/fonts/Rubik-OFL.txt">Rubik</a><a href="#main">Наверх ↑</a></div>
+</div></footer>
+</body></html>

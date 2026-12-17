@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block js %}<script defer src="assets/js/gallery.js"></script>{% endblock %}
+{% block content %}
+<div class="wrap block"><div class="eyebrow"><i class="icon paw"></i>Кадры из игры</div><h1>Галерея</h1>
+<div class="filters" aria-label="Категории снимков">
+{% for cat in ['Все','Мир','Интерфейс','Стройка'] %}<button aria-pressed="{{'true' if loop.first else 'false'}}">{{cat}}</button>{% endfor %}
+</div>
+<div class="shots">
+{% for id,title,category,detail in shots %}
+<a class="panel shot" data-cat="{{category}}" href="assets/images/{{id}}.webp"><img src="assets/images/{{id}}.webp" alt="{{title}}" loading="lazy"><div><h3>{{title}} <span>↗</span></h3><p>{{detail}}</p></div></a>
+{% endfor %}</div></div>
+<dialog id="zoom" aria-labelledby="caption"><div class="between"><strong id="caption"></strong><button class="plain" id="closeImage">Закрыть ×</button></div><img id="large" alt=""><div class="between"><button class="btn small" id="prev" aria-label="Предыдущий кадр">←</button><output id="number"></output><button class="btn small" id="forward" aria-label="Следующий кадр">→</button></div></dialog>
+{% endblock %}

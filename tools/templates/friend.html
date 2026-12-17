@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block js %}<script defer src="assets/js/friend.js"></script>{% endblock %}
+{% block content %}
+<div class="wrap block">
+<div class="eyebrow"><i class="icon paw"></i>Твой спутник</div><h1>Знакомься, Боря</h1>
+<div class="split friendtop">
+<div class="portrait"><img src="assets/images/hill.webp" alt="Боря в траве у дома на цветущем склоне"></div>
+<div><h2>Слушай, как он отвечает</h2><p>Похвали Борю за добычу — услышишь мяуканье кота Сайласа. Угости друга яблоком или успокой после неприятностей, и он замурлычет. Реплики можно прочитать на экране.</p>
+<div class="actions"><button class="btn gold small" data-sound="meow">▶ Мяуканье</button><button class="btn small" data-sound="purr">▶ Мурлыканье</button></div>
+<audio id="meow" src="assets/audio/silas.ogg" preload="none"></audio><audio id="purr" src="assets/audio/purr1.ogg" preload="none"></audio>
+<p class="fine">В игре нажми <kbd>J</kbd> → Отчёт → Голос, чтобы изменить громкость новых реплик.</p></div></div>
+<section class="strip"><img src="assets/images/borya.png" alt=""><div><div class="eyebrow">Факт из заголовка игры</div><strong id="fact" aria-live="polite"></strong></div><button id="next" class="btn small">Ещё факт →</button></section>
+<h2>Восемь характеров</h2><p>При первом знакомстве дневник запоминает один характер. Открой вкладку «Боря», чтобы узнать, что любит твой напарник.</p>
+<div class="traits">
+{% for n,t in [('Следопыт','Раньше замечает угрозы. Любит высоту и новые биомы.'),('Соня','Быстро набирается сил. Не любит работать ночью.'),('Лакомка','Радуется угощению и рыбалке.'),('Заботливый','Быстрее лечит тебя и переживает, когда ты ранен.'),('Шутник','Быстрее мирится. Любит шутки и поездки на лодке.'),('Садовник','Чаще пересаживает урожай. Любит ростки и животных.'),('Рудознатец','Любит пещеры. Лучше ищет руду и даёт за неё опыт.'),('Тихоня','Раньше отступает в опасности и ценит поддержку.')] %}
+<article class="panel pad"><i class="icon paw"></i><h3>{{n}}</h3><p>{{t}}</p></article>
+{% endfor %}
+</div><a class="textlink" href="guide.html#bond">Как помириться с Борей →</a>
+</div>
+{% endblock %}

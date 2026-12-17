@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block js %}<script defer src="assets/js/guide.js"></script>{% endblock %}
+{% block content %}
+<div class="wrap block">
+<div class="eyebrow"><i class="icon paw"></i>Дневник путешественника</div><h1>Справочник</h1>
+<div class="actions keys"><span><kbd>J</kbd> Дневник</span><span><kbd>O</kbd> Панель</span><span><kbd>R</kbd> Общение</span><span><kbd>K</kbd> Навыки</span></div>
+<div class="search"><input type="search" id="search" aria-label="Поиск по справочнику" placeholder="Найти, например «шахта» или «лагерь»"><output id="matches" aria-live="polite"></output></div>
+<div class="guidegrid">
+<aside class="panel"><div class="eyebrow">Разделы</div>
+{% for id,heading in [('start','Первые шаги'),('jobs','Поручения'),('bond','Характер и дружба'),('routes','Экспедиции'),('building','Строительство'),('controls','Панель и звуки')] %}
+<a href="#{{id}}">{{heading}}</a>
+{% endfor %}</aside>
+<div id="entries">
+{% for id,heading,chapters in [('start','Первые шаги',['Установка','Первое приключение']),('jobs','Поручения',['Поручения']),('bond','Характер и дружба',['Характер и отношения']),('routes','Экспедиции',['Экспедиции']),('building','Строительство',['Дом Бори']),('controls','Панель и звуки',['Новое в 2.0.0','Голос Бори','Меню и безопасность'])] %}
+<section id="{{id}}"><h2>{{heading}}</h2>
+{% for chapter in chapters %}{% for paragraph in guide[chapter] %}
+<p>{% for bit in paragraph.split('**') %}{% if loop.index is even %}<strong>{{bit}}</strong>{% else %}{{bit}}{% endif %}{% endfor %}</p>
+{% endfor %}{% endfor %}
+{% if id=='building' %}<a class="textlink" href="house.html">Открыть чертёж и список материалов →</a>{% endif %}</section>
+{% endfor %}
+<div id="empty" hidden><h3>Совпадений нет</h3><p>Попробуй более короткое слово или сбрось поиск.</p><button class="btn small" id="clearSearch">Показать всё</button></div>
+</div></div></div>
+{% endblock %}

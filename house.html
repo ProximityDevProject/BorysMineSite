@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Дом в 3D · МяуCraft — Боря Edition</title>
+<meta name="description" content="Мод для одиночного выживания в Minecraft Java 1.21.1. Подружись с Борей, уходи с ним в экспедиции и построй дом у реки.">
+<meta name="theme-color" content="#191822">
+<link rel="icon" href="assets/images/borya.png">
+<link rel="preload" href="assets/fonts/pixel.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script defer src="assets/js/site.js"></script>
+<script defer src="assets/js/model.js"></script><script defer src="assets/js/supplies.js"></script></head>
+<body class="house">
+<a class="skip" href="#main">К содержанию</a>
+<header><nav class="wrap" aria-label="Основное меню">
+<a href="index.html" class="brand"><img width="42" height="42" alt="" src="assets/images/borya.png">Мяу<span>Craft</span></a>
+<button id="burger" aria-controls="links" aria-expanded="false" aria-label="Меню"><i></i><i></i><i></i></button>
+<div id="links">
+<a href="index.html">Главная</a>
+<a href="friend.html">Про Борю</a>
+<a href="house.html" aria-current="page">Дом в 3D</a>
+<a href="gallery.html">Галерея</a>
+<a href="guide.html">Справочник</a>
+</div>
+<a class="btn gold small" href="download.html"><i class="icon down"></i>Скачать</a>
+</nav></header>
+<main id="main">
+<div class="wrap block"><div class="eyebrow"><i class="icon paw"></i>Интерактивный чертёж</div><h1>Дом Бори в 3D</h1>
+<div class="split build">
+<div class="panel pad">
+<div class="stage"><canvas id="model" width="1000" height="750" tabindex="0" aria-label="Объёмная модель дома. Вращение мышью, пальцем или стрелками."></canvas></div>
+<div class="between fine"><span>Вращай мышью или пальцем</span><output id="count" for="level">296 / 296</output></div>
+<input type="range" min="0" max="296" id="level" value="296" aria-label="Количество построенных блоков">
+<div class="actions"><button class="btn gold small" id="play">▶ Построить</button><button class="btn small" id="cut">Без крыши</button><button class="plain" id="resetView">Сбросить вид</button></div>
+</div>
+<div><h2>От фундамента до крыши</h2><p>Модель повторяет порядок всех 296 блоков. В игре Боря ставит по блоку каждые пять тиков, а дверь и кровать устанавливает целиком.</p>
+<ol class="steps"><li>Подготовь ровную площадку 9×9 и освободи девять блоков в высоту.</li><li>Посмотри на землю под центральной ступенькой. Нажми <kbd>J</kbd> → Отчёт → Дом и экспедиции → Разметить.</li><li>Выйди за разметку и нажми «Построить». Держи материалы при себе. Без задержек стройка займёт около 74 секунд.</li></ol><a class="textlink" href="guide.html#building">Если стройка остановилась →</a></div>
+</div>
+<section class="inventory"><div class="between"><h2>Запасы для дома</h2><output id="total" aria-live="polite"></output></div><p>Отмечай собранные материалы. Список хранится в этом браузере и не связан с игровым инвентарём.</p>
+<div class="items">
+<label><input type="checkbox" value="52"><span>Булыжник</span><b>×52</b></label>
+<label><input type="checkbox" value="58"><span>Дубовые доски</span><b>×58</b></label>
+<label><input type="checkbox" value="50"><span>Дубовые брёвна</span><b>×50</b></label>
+<label><input type="checkbox" value="72"><span>Еловые ступеньки</span><b>×72</b></label>
+<label><input type="checkbox" value="10"><span>Еловые плиты</span><b>×10</b></label>
+<label><input type="checkbox" value="22"><span>Стекло</span><b>×22</b></label>
+<label><input type="checkbox" value="7"><span>Дубовый забор</span><b>×7</b></label>
+<label><input type="checkbox" value="3"><span>Ступени из булыжника</span><b>×3</b></label>
+<label><input type="checkbox" value="1"><span>Ограда из булыжника</span><b>×1</b></label>
+<label><input type="checkbox" value="1"><span>Дубовая дверь</span><b>×1</b></label>
+<label><input type="checkbox" value="4"><span>Фонарь</span><b>×4</b></label>
+<label><input type="checkbox" value="9"><span>Красный ковёр</span><b>×9</b></label>
+<label><input type="checkbox" value="1"><span>Белая кровать</span><b>×1</b></label>
+<label><input type="checkbox" value="2"><span>Бочка</span><b>×2</b></label>
+<label><input type="checkbox" value="1"><span>Верстак</span><b>×1</b></label>
+<label><input type="checkbox" value="1"><span>Печь</span><b>×1</b></label>
+</div><button class="plain" id="clear" disabled>Снять отметки</button></section>
+</div>
+</main>
+<footer><div class="wrap">
+<div class="between"><a class="brand" href="index.html"><img width="38" height="38" src="assets/images/borya.png" alt="">Мяу<span>Craft</span></a>
+<div class="footlinks"><a href="guide.html">Помощь</a><a href="https://github.com/ProximityDevProject/BoryaMine">GitHub мода ↗</a><a href="https://github.com/ProximityDevProject/BorysMineSite">Код сайта ↗</a></div></div>
+<p>Боря Edition — GG_godd. Автор оригинального мода «Боря» — DoNila.<br>Неофициальная модификация для Minecraft. Проект не связан с Mojang или Microsoft.</p>
+<div class="footlinks fine"><a href="assets/audio/credits.txt">Записи и авторы</a><a href="assets/fonts/Pixelify-OFL.txt">Pixelify Sans</a><a href="assets/fonts/Rubik-OFL.txt">Rubik</a><a href="#main">Наверх ↑</a></div>
+</div></footer>
+</body></html>
