@@ -25,5 +25,5 @@ shots = [
 guide = json.loads((tools / 'guide.json').read_text())
 for name, title in pages.items():
     doc = env.get_template(name+'.html').render(name=name, title=title, pages=pages,
-              shots=shots, guide=guide, release='https://raw.githubusercontent.com/ProximityDevProject/BoryaMine/v2.1.0/dist/Borya-Journey-2.1.0')
+              shots=shots, guide=guide, release='https://raw.githubusercontent.com/ProximityDevProject/BoryaMine/v2.1.0-r2/dist/Borya-Journey-2.1.0')
     (tools.parent / (name+'.html')).write_text(doc+'\n')

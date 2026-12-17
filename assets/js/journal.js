@@ -46,6 +46,8 @@ let story=0,slot=0,writing=false;
 const field=$('#note'), drafts=new Map();
 function page(){
  const i=writing?slot:story, n=writing?8:6;
+ const jump=$("#jump");jump.replaceChildren(...Array.from({length:n},(_,k)=>new Option(writing?"Лист "+(k+1):(k+1)+" · "+chapters[k][0],k)));jump.value=i;
+ $("#read").setAttribute("aria-pressed",String(!writing));$("#write").setAttribute("aria-pressed",String(writing));
  $('#where').textContent=(i+1)+' / '+n;
  $('#prev').disabled=i===0;$('#forward').disabled=i===n-1;
  $('#read').classList.toggle('gold',!writing);$('#write').classList.toggle('gold',writing);
@@ -76,5 +78,17 @@ document.addEventListener('keydown',e=>{
  if(e.key==='ArrowRight')$('#forward').click();
  if(e.key==='ArrowLeft')$('#prev').click();
 });
+$("#jump").onchange=e=>{if(writing)slot=+e.target.value;else story=+e.target.value;page()};
+$("#exportNotes").onclick=()=>{
+ const entries=[];
+ for(let k=0;k<8;k++){
+  let value=drafts.get(k);
+  try{value??=localStorage.getItem("borya.note."+k)}catch{}
+  if(value)entries.push("Лист "+(k+1)+"\n"+value);
+ }
+ if(!entries.length){writing=true;page();$("#saved").textContent="Записей пока нет";field.focus();return}
+ const link=document.createElement("a");link.download="Дневник Бори.txt";
+ link.href=URL.createObjectURL(new Blob(["\ufeff"+entries.join("\n\n")],{type:"text/plain;charset=utf-8"}));link.click();setTimeout(()=>URL.revokeObjectURL(link.href),3000);
+};
 page();
 })();

@@ -1,12 +1,14 @@
 {% extends 'base.html' %}
+{% block js %}<script defer src="assets/js/verify.js"></script>{% endblock %}
 {% block content %}
-<div class="wrap block"><div class="eyebrow"><i class="icon paw"></i>Стабильный релиз · 2.1.0</div><h1>Скачать МяуCraft</h1><p class="lead">Minecraft Java 1.21.1 · Java 21 · Fabric Loader 0.16.14</p>
+<div class="wrap block"><div class="eyebrow"><i class="icon paw"></i>Релиз 2.1.0 · сборка 2</div><h1>Скачать МяуCraft</h1><p class="lead">Minecraft Java 1.21.1 · Java 21 · Fabric Loader 0.16.14</p>
 <div class="downloads">
-{% for ext,name,size,desc,hash in [('.jar','Только мод','8,8 МБ','Выбирай, если Fabric API 0.116.15 для Minecraft 1.21.1 уже стоит.','e2243130de29d99c0b6e29b199875227c2016cc7c7b69fdbea03f88c87e410ff'),('-Pack.zip','Комплект с Fabric API','11,0 МБ','В архиве два JAR, руководство и лицензии. Подойдёт для первой установки.','90aba2095a1777f2335abe57cc70a6414ccad6051cf44e8ccf6ee88ad0383ad9')] %}
+{% for ext,name,size,desc,hash in [('.jar','Только мод','8,8 МБ','Выбирай, если Fabric API 0.116.15 для Minecraft 1.21.1 уже стоит.','7ec0fa8c581d8b9ce58d588c683e39803dfe667cc169d86cca97311b1ce15ab6'),('-Pack.zip','Комплект с Fabric API','11,0 МБ','В архиве два JAR, руководство и лицензии. Подойдёт для первой установки.','a75abbd03f4aa6f42140a0d5cac9832a7b4dc8318dd8a6cbcbd4175252b6c594')] %}
 <article class="panel pad"><h3>{{name}}</h3><p>{{desc}}</p><a class="btn {{'gold' if loop.first}}" href="{{release}}{{ext}}" download><i class="icon down"></i>Скачать {{'JAR' if loop.first else 'ZIP'}} · {{size}}</a><details><summary>Проверить SHA-256</summary><code>{{hash}}</code></details></article>
 {% endfor %}</div>
+<section class="panel pad verify"><h3>Проверить скачанный файл</h3><p>Выбери JAR или ZIP этой сборки. Браузер сверит SHA-256 прямо на устройстве. Файл останется у тебя.</p><input type="file" id="verify" accept=".jar,.zip" aria-label="Выбрать скачанный файл"><output id="result" role="status"></output></section>
 <div class="split install"><div><h2>Как установить</h2>
 <ol class="steps"><li>Сохрани резервную копию мира. Удали из папки <code>mods</code> прежние версии Бори и mcfriend.</li><li>Установи Java 21 и <a href="https://fabricmc.net/use/installer/">Fabric Loader</a> для Minecraft 1.21.1.</li><li>Если скачал ZIP, распакуй его. Перенеси JAR мода и Fabric API в папку <code>mods</code>. Оставь по одной копии каждого файла.</li><li>Запусти профиль Fabric, открой мир и нажми <kbd>J</kbd>.</li></ol></div>
 <div class="panel pad"><h3>Полезно знать</h3><p>Мод рассчитан на одиночное выживание. Для фона меню не нужно устанавливать шейдеры.</p><p>Если игра не запускается, проверь версии загрузчика и Fabric API. Другие моды главного меню могут конфликтовать с новым экраном.</p>
-<a class="textlink" href="guide.html#start">Открыть старый мир →</a><br><a class="textlink" href="https://github.com/ProximityDevProject/BoryaMine/releases/tag/v2.1.0">Описание релиза на GitHub ↗</a></div></div></div>
+<a class="textlink" href="guide.html#start">Открыть старый мир →</a><br><a class="textlink" href="https://github.com/ProximityDevProject/BoryaMine/releases/tag/v2.1.0-r2">Описание релиза на GitHub ↗</a></div></div></div>
 {% endblock %}

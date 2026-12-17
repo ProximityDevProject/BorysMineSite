@@ -6,11 +6,14 @@
 <title>Скачать · МяуCraft — Боря Edition</title>
 <meta name="description" content="Мод для одиночного выживания в Minecraft Java 1.21.1. Подружись с Борей, уходи с ним в экспедиции и построй дом у реки.">
 <meta name="theme-color" content="#191822">
+<script src="assets/js/theme.js"></script>
+<meta property="og:image" content="https://proximitydevproject.github.io/BorysMineSite/assets/images/hill.webp">
+<meta property="og:title" content="Скачать · МяуCraft — Боря Edition">
 <link rel="icon" href="assets/images/borya.png">
 <link rel="preload" href="assets/fonts/pixel.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css">
 <script defer src="assets/js/site.js"></script>
-</head>
+<script defer src="assets/js/verify.js"></script></head>
 <body class="download">
 <a class="skip" href="#main">К содержанию</a>
 <header><nav class="wrap" aria-label="Основное меню">
@@ -24,18 +27,20 @@
 <a href="gallery.html">Галерея</a>
 <a href="guide.html">Справочник</a>
 </div>
+<button id="theme" aria-label="Сменить тему"><svg viewBox="0 0 16 16" width="24" height="24" fill="currentColor" aria-hidden="true"><path class="moon" d="M6 1H4v2H2v3H1v5h2v2h2v2h7v-2h2v-2h1V9h-3v1H9V9H7V7H6V5H5V3h1zM12 1h1v2h2v1h-2v2h-1V4h-2V3h2z"/><path class="sun" d="M7 0h2v3H7zM7 13h2v3H7zM0 7h3v2H0zM13 7h3v2h-3zM2 2h2v2H2zM12 12h2v2h-2zM12 2h2v2h-2zM2 12h2v2H2zM6 4h4v2h2v4h-2v2H6v-2H4V6h2z"/></svg></button>
 <a class="btn gold small" href="download.html" aria-current="page"><i class="icon down"></i>Скачать</a>
 </nav></header>
 <main id="main">
-<div class="wrap block"><div class="eyebrow"><i class="icon paw"></i>Стабильный релиз · 2.1.0</div><h1>Скачать МяуCraft</h1><p class="lead">Minecraft Java 1.21.1 · Java 21 · Fabric Loader 0.16.14</p>
+<div class="wrap block"><div class="eyebrow"><i class="icon paw"></i>Релиз 2.1.0 · сборка 2</div><h1>Скачать МяуCraft</h1><p class="lead">Minecraft Java 1.21.1 · Java 21 · Fabric Loader 0.16.14</p>
 <div class="downloads">
-<article class="panel pad"><h3>Только мод</h3><p>Выбирай, если Fabric API 0.116.15 для Minecraft 1.21.1 уже стоит.</p><a class="btn gold" href="https://raw.githubusercontent.com/ProximityDevProject/BoryaMine/v2.1.0/dist/Borya-Journey-2.1.0.jar" download><i class="icon down"></i>Скачать JAR · 8,8 МБ</a><details><summary>Проверить SHA-256</summary><code>e2243130de29d99c0b6e29b199875227c2016cc7c7b69fdbea03f88c87e410ff</code></details></article>
-<article class="panel pad"><h3>Комплект с Fabric API</h3><p>В архиве два JAR, руководство и лицензии. Подойдёт для первой установки.</p><a class="btn " href="https://raw.githubusercontent.com/ProximityDevProject/BoryaMine/v2.1.0/dist/Borya-Journey-2.1.0-Pack.zip" download><i class="icon down"></i>Скачать ZIP · 11,0 МБ</a><details><summary>Проверить SHA-256</summary><code>90aba2095a1777f2335abe57cc70a6414ccad6051cf44e8ccf6ee88ad0383ad9</code></details></article>
+<article class="panel pad"><h3>Только мод</h3><p>Выбирай, если Fabric API 0.116.15 для Minecraft 1.21.1 уже стоит.</p><a class="btn gold" href="https://raw.githubusercontent.com/ProximityDevProject/BoryaMine/v2.1.0-r2/dist/Borya-Journey-2.1.0.jar" download><i class="icon down"></i>Скачать JAR · 8,8 МБ</a><details><summary>Проверить SHA-256</summary><code>7ec0fa8c581d8b9ce58d588c683e39803dfe667cc169d86cca97311b1ce15ab6</code></details></article>
+<article class="panel pad"><h3>Комплект с Fabric API</h3><p>В архиве два JAR, руководство и лицензии. Подойдёт для первой установки.</p><a class="btn " href="https://raw.githubusercontent.com/ProximityDevProject/BoryaMine/v2.1.0-r2/dist/Borya-Journey-2.1.0-Pack.zip" download><i class="icon down"></i>Скачать ZIP · 11,0 МБ</a><details><summary>Проверить SHA-256</summary><code>a75abbd03f4aa6f42140a0d5cac9832a7b4dc8318dd8a6cbcbd4175252b6c594</code></details></article>
 </div>
+<section class="panel pad verify"><h3>Проверить скачанный файл</h3><p>Выбери JAR или ZIP этой сборки. Браузер сверит SHA-256 прямо на устройстве. Файл останется у тебя.</p><input type="file" id="verify" accept=".jar,.zip" aria-label="Выбрать скачанный файл"><output id="result" role="status"></output></section>
 <div class="split install"><div><h2>Как установить</h2>
 <ol class="steps"><li>Сохрани резервную копию мира. Удали из папки <code>mods</code> прежние версии Бори и mcfriend.</li><li>Установи Java 21 и <a href="https://fabricmc.net/use/installer/">Fabric Loader</a> для Minecraft 1.21.1.</li><li>Если скачал ZIP, распакуй его. Перенеси JAR мода и Fabric API в папку <code>mods</code>. Оставь по одной копии каждого файла.</li><li>Запусти профиль Fabric, открой мир и нажми <kbd>J</kbd>.</li></ol></div>
 <div class="panel pad"><h3>Полезно знать</h3><p>Мод рассчитан на одиночное выживание. Для фона меню не нужно устанавливать шейдеры.</p><p>Если игра не запускается, проверь версии загрузчика и Fabric API. Другие моды главного меню могут конфликтовать с новым экраном.</p>
-<a class="textlink" href="guide.html#start">Открыть старый мир →</a><br><a class="textlink" href="https://github.com/ProximityDevProject/BoryaMine/releases/tag/v2.1.0">Описание релиза на GitHub ↗</a></div></div></div>
+<a class="textlink" href="guide.html#start">Открыть старый мир →</a><br><a class="textlink" href="https://github.com/ProximityDevProject/BoryaMine/releases/tag/v2.1.0-r2">Описание релиза на GitHub ↗</a></div></div></div>
 </main>
 <footer><div class="wrap">
 <div class="between"><a class="brand" href="index.html"><img width="38" height="38" src="assets/images/borya.png" alt="">Мяу<span>Craft</span></a>

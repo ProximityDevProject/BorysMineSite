@@ -5,6 +5,7 @@ function show(i){
   current=(i+visible.length)%visible.length;
   const shot=visible[current],title=shot.querySelector('img').alt;
   $('#caption').textContent=title;
+  $("#detail").textContent=shot.querySelector("p").textContent;
   $('#large').src=shot.href;
   $('#large').alt=title;
   $('#number').textContent=(current+1)+' / '+visible.length;
@@ -28,3 +29,14 @@ zoom.onkeydown=e=>{
   if(e.key==='ArrowLeft')show(current-1)
 };
 zoom.onclick=e=>{if(e.target===zoom)zoom.close()};
+let startTouch;
+$('#large').addEventListener('touchstart', e=>{
+  startTouch=e.touches.length===1 ? e.touches[0] : null;
+},{passive:true});
+$('#large').addEventListener('touchend', e=>{
+  if(!startTouch||e.touches.length)return;
+  const dx=e.changedTouches[0].clientX-startTouch.clientX;
+  const dy=e.changedTouches[0].clientY-startTouch.clientY;
+  if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.6)show(current+(dx<0?1:-1));
+  startTouch=null;
+});

@@ -1,11 +1,16 @@
 {% extends 'base.html' %}
 {% block content %}
 <section class="hero"><div class="wrap">
-<div class="pill"><i></i> Релиз 2.1.0 <span>•</span> Minecraft Java 1.21.1</div>
+<div class="pill"><i></i> 2.1.0 · сборка 2 <span>•</span> Minecraft Java 1.21.1</div>
 <h1>МяуCraft<small>Боря Edition</small></h1>
 <p>В переплёте дневника Боря нашёл рыжий волосок. Пройди по следам кошки Искры и узнай, почему в долине погасли маяки.</p>
 <div class="actions"><a href="download.html" class="btn gold"><i class="icon down"></i>Скачать мод</a><a href="journal.html" class="btn dark"><i class="icon paw"></i>Маяки тихой долины</a></div>
-</div><div class="turf"></div></section>
+</div><div class="sparks" aria-hidden="true">{% for i in range(10) %}<i style="left:{{51+(i*17)%47}}%;top:{{43+(i*19)%45}}%;animation-delay:-{{i*0.7}}s"></i>{% endfor %}</div><div class="turf"></div></section>
+<section class="wrap shortcuts" aria-label="Быстрые подсказки">
+{% for key,label,part in [('J','Дневник','story'),('O','Панель','controls'),('R','Общение','bond'),('K','Навыки','bond')] %}
+<a href="guide.html#{{part}}"><kbd>{{key}}</kbd>{{label}}</a>
+{% endfor %}
+</section>
 <section class="wrap block">
 <div class="eyebrow"><i class="icon paw"></i>Вместе с Борей</div><h2>С чего начнём?</h2>
 <div class="cards">
